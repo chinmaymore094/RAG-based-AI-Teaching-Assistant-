@@ -1,0 +1,271 @@
+{
+    "chunks": [
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 0.0,
+            "end": 27.48,
+            "text": " Next, we will talk about an important concept in Java, which is called input.  We will talk about how to get input in Java.  We have learned how to print output in Java, how to make variables,  and what are the different data types to make variables.  Now we will talk about how to get input from the user."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 28.28,
+            "end": 52.8,
+            "text": " For example, Google search asks us what we want to search.  It is possible that we make a program or a calculator.  In the calculator, we want to know what is the value of A and B.  For that, we have to ask the user what value they want to give us.  For that, the program will have to take input."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 52.8,
+            "end": 79.24,
+            "text": " To get input, we make an object of the scanner class.  Like we have made a class, Java Basics, there is another class that exists.  The name of this class is Scanner.  For now, we will ignore who has made this scanner class and why.  This scanner class is already made in Java."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 79.24,
+            "end": 111.08,
+            "text": " All its related functions are also made.  We just have to write scanner sc=\"new scanner system.in\".  In our code, we will write import java.util.star.  These two lines are very simple.  We will study them in detail later."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 111.08,
+            "end": 128.44,
+            "text": " I know I keep saying that we will study them later.  But we will understand their meaning in the class of OOPS when we cover the basic concepts.  So for now, there is no need to worry about these things.  But you still want to know a little.  So this is a package that we have imported."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 128.44,
+            "end": 144.12,
+            "text": " That is, there will be a package somewhere in Java that will have a lot of classes.  For example, we have made a class, we have made another class, we have made 5-6 classes.  We have written different types of code in it.  And we have made a package by joining them.  We have used a similar package."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 144.12,
+            "end": 158.72,
+            "text": " The name of that package is util.  So we have imported all the things of the util package in our code.  Now here we have made a scanner class in the package.  We are making an object of it.  What is an object? We will study about it later."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 158.72,
+            "end": 180.72,
+            "text": " As we used to write system.out, similarly for input, we have written system.in.  And now to take any input, what do we have to write?  sc.next  So we will store this input in a string.  Suppose we have given it a name, input is equal to."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 180.72,
+            "end": 205.72,
+            "text": " So whatever input comes, this object captures the input with the help of this function, which is named next.  Whatever input comes from next, we have stored it in the string type variable.  Here the name of our variable is input.  And here because a curly brace was removed, we have put it.  So whatever input will be captured from here in Java, it will be stored inside this input."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 205.72,
+            "end": 221.72,
+            "text": " Let's run it once.  What did we pass? We have to pass a name.  So I passed the name Tony.  And my program is over.  Why is it over? Because Tony came here and went to sc.next."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 221.72,
+            "end": 236.72,
+            "text": " Here my input went through sc.next and was stored in this input.  But after that it was stored, where did I print it?  So let's print it once.  system.out.println  input"
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 236.72,
+            "end": 253.72,
+            "text": " Now I run the code again.  Now I have to enter Tony again.  So I wrote tony and pressed enter.  So what happened to me? Tony came to my screen and was printed again.  How was it printed? First it would have been stored in the input."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 253.72,
+            "end": 269.72,
+            "text": " Then I output the value of the input.  So the value in it, that is, Tony, was output on my screen.  So we use this .next to capture any word.  Now it is not necessary that I have to keep the name of this object sc.  I can also keep the name of this object scanner."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 269.72,
+            "end": 289.72,
+            "text": " Some people can keep the name of this object as sc.n.  But I like to keep it sc.  You can keep the name of your scanner object as you like.  So the work of the scanner object is to use different functions.  Capture different data types and store it in a variable."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 289.72,
+            "end": 306.72,
+            "text": " So here it captured a string.  But suppose I had to capture the whole name.  Till now I had passed Tony.  But this time I passed Tony Stark.  That is, there is a first name and a last name."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 306.72,
+            "end": 327.72,
+            "text": " But when I entered and printed, only Tony was printed.  Why is this? Because this function captures only up to the next line.  As soon as you give space, it will ignore everything in front.  So only Tony was stored in the input.  If I had to store the whole name, then I had to use another function."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 327.72,
+            "end": 350.72,
+            "text": " Whose name is sc.nextline.  So when you have to store spaces, we use nextline.  So let's make a new string here.  Name is equal to system.out.println name  And we will comment out both these lines."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 350.72,
+            "end": 366.72,
+            "text": " So we commented them out.  Now we will capture the whole name and then print it.  So let's run the code again.  And this time we will enter the whole name Tony Stark.  We had to save this code and run it."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 366.72,
+            "end": 385.72,
+            "text": " We will enter the name Tony Stark again.  So this time the whole string will be printed for us.  In fact, if we want to write a sentence here.  This is Shraddha teaching you Java.  So this whole string will be stored."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 385.72,
+            "end": 412.72,
+            "text": " That is, if we have to take the whole sentence, then we will use nextline.  If we have to take a single word input, then we can use next.  Similarly, if I have to take a number input, then to take an integer input, I will use nextint.  Like int number is equal to sc.nextint  And then we can print this number."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 412.72,
+            "end": 419.72,
+            "text": " Let's do this too.  Comment out.  Save.  Now run.  So this time I have to enter a number."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 419.72,
+            "end": 430.72,
+            "text": " I entered 25.  So 25 echoed back for me.  25 was input through nextint.  And it was saved in the number.  And then we got it printed."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 430.72,
+            "end": 446.72,
+            "text": " So the type of number we want to enter, the type of value we want to enter.  We will have to change our functions accordingly.  What are the functions?  One is next for the word.  Nextline is with spaces."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 446.72,
+            "end": 465.72,
+            "text": " If you want to take the whole paragraph, the whole sentence, the whole multi-word sentence.  Nextint is for integer.  Similarly, float is for floating value.  Let's say we have to enter the price.  Is equal to sc.nextfloat"
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 465.72,
+            "end": 475.72,
+            "text": " What is the method to write?  Very easy way to remember.  Next we know.  The second word after that has the first letter capital.  Float is float's F capital."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 475.72,
+            "end": 488.72,
+            "text": " Int is int's I capital.  Line is line's L capital.  And in this way we can print our price.  Now we have entered.  First we have to enter a number."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 488.72,
+            "end": 500.72,
+            "text": " After that we have to enter a floating value.  Like 3.14  So again 3.14 echoed and came to us.  Printed and came.  Now how many types of input functions do we have?"
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 500.72,
+            "end": 514.72,
+            "text": " There are many input functions.  Among these, the most basic next, nextline, nextint.  We have read all three.  These three are going to be used the most.  After that, if you want to enter byte type data, you can use nextbyte."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 514.72,
+            "end": 525.72,
+            "text": " If you want to do float type, you can use nextfloat.  If you want to do double type, you can use nextdouble.  Next you can use boolean.  Next you can use short.  And nextlong can be used."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 525.72,
+            "end": 546.72,
+            "text": " Whichever type of input we want to take, we can use the same type of function.  If you want to take simply double type data, we will write sc.nextdouble.  And we will store it in a double type variable.  I want you to do a little experimentation with this.  Try these last three with these three."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 546.72,
+            "end": 559.72,
+            "text": " You are printing each value by taking input.  We will do some things ourselves.  A little error will come.  Then we will learn a little bit about what is Java programming.  And you have to try to solve the errors yourself."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 559.72,
+            "end": 579.72,
+            "text": " Mostly the meaning of the errors is understood there.  And the best way to tell in any programming language.  If you have a small error.  Then simply copy that error and paste it on Google.  Google will tell us the best way to solve that error."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 579.72,
+            "end": 594.72,
+            "text": " You will see a site in coding again and again.  Whenever you are googling things, you will be googling errors.  Its name is Stack Overflow.  This site is called Stack Overflow.  In which there are a lot of errors."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 594.72,
+            "end": 610.72,
+            "text": " There are a lot of problems.  You will get solutions for them.  It is a very beautiful site.  Developers and engineers are solving the questions here.  You can post your queries for free."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 610.72,
+            "end": 622.72,
+            "text": " People will help you.  You will get answers to your questions.  You will get solutions for errors.  And now whatever Java we are learning.  In the first 3-4 years of your programming."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 622.72,
+            "end": 635.72,
+            "text": " Maybe you have an error.  Which no one posted on Stack Overflow.  Because everyone gets the same type of errors in coding.  Because there are machines.  We will miss things a lot."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 635.72,
+            "end": 649.72,
+            "text": " So the same errors come.  You will get some solution.  When we go to Chrome and learn a little bit.  So all the errors, problems, and obstacles.  Do not worry while writing code."
+        },
+        {
+            "number": "9",
+            "title": "Input In Java",
+            "start": 649.72,
+            "end": 652.72,
+            "text": " They will teach us a lot about coding and programming."
+        }
+    ],
+    "text": " Next, we will talk about an important concept in Java, which is called input. We will talk about how to get input in Java. We have learned how to print output in Java, how to make variables, and what are the different data types to make variables. Now we will talk about how to get input from the user. For example, Google search asks us what we want to search. It is possible that we make a program or a calculator. In the calculator, we want to know what is the value of A and B. For that, we have to ask the user what value they want to give us. For that, the program will have to take input. To get input, we make an object of the scanner class. Like we have made a class, Java Basics, there is another class that exists. The name of this class is Scanner. For now, we will ignore who has made this scanner class and why. This scanner class is already made in Java. All its related functions are also made. We just have to write scanner sc=\"new scanner system.in\". In our code, we will write import java.util.star. These two lines are very simple. We will study them in detail later. I know I keep saying that we will study them later. But we will understand their meaning in the class of OOPS when we cover the basic concepts. So for now, there is no need to worry about these things. But you still want to know a little. So this is a package that we have imported. That is, there will be a package somewhere in Java that will have a lot of classes. For example, we have made a class, we have made another class, we have made 5-6 classes. We have written different types of code in it. And we have made a package by joining them. We have used a similar package. The name of that package is util. So we have imported all the things of the util package in our code. Now here we have made a scanner class in the package. We are making an object of it. What is an object? We will study about it later. As we used to write system.out, similarly for input, we have written system.in. And now to take any input, what do we have to write? sc.next So we will store this input in a string. Suppose we have given it a name, input is equal to. So whatever input comes, this object captures the input with the help of this function, which is named next. Whatever input comes from next, we have stored it in the string type variable. Here the name of our variable is input. And here because a curly brace was removed, we have put it. So whatever input will be captured from here in Java, it will be stored inside this input. Let's run it once. What did we pass? We have to pass a name. So I passed the name Tony. And my program is over. Why is it over? Because Tony came here and went to sc.next. Here my input went through sc.next and was stored in this input. But after that it was stored, where did I print it? So let's print it once. system.out.println input Now I run the code again. Now I have to enter Tony again. So I wrote tony and pressed enter. So what happened to me? Tony came to my screen and was printed again. How was it printed? First it would have been stored in the input. Then I output the value of the input. So the value in it, that is, Tony, was output on my screen. So we use this .next to capture any word. Now it is not necessary that I have to keep the name of this object sc. I can also keep the name of this object scanner. Some people can keep the name of this object as sc.n. But I like to keep it sc. You can keep the name of your scanner object as you like. So the work of the scanner object is to use different functions. Capture different data types and store it in a variable. So here it captured a string. But suppose I had to capture the whole name. Till now I had passed Tony. But this time I passed Tony Stark. That is, there is a first name and a last name. But when I entered and printed, only Tony was printed. Why is this? Because this function captures only up to the next line. As soon as you give space, it will ignore everything in front. So only Tony was stored in the input. If I had to store the whole name, then I had to use another function. Whose name is sc.nextline. So when you have to store spaces, we use nextline. So let's make a new string here. Name is equal to system.out.println name And we will comment out both these lines. So we commented them out. Now we will capture the whole name and then print it. So let's run the code again. And this time we will enter the whole name Tony Stark. We had to save this code and run it. We will enter the name Tony Stark again. So this time the whole string will be printed for us. In fact, if we want to write a sentence here. This is Shraddha teaching you Java. So this whole string will be stored. That is, if we have to take the whole sentence, then we will use nextline. If we have to take a single word input, then we can use next. Similarly, if I have to take a number input, then to take an integer input, I will use nextint. Like int number is equal to sc.nextint And then we can print this number. Let's do this too. Comment out. Save. Now run. So this time I have to enter a number. I entered 25. So 25 echoed back for me. 25 was input through nextint. And it was saved in the number. And then we got it printed. So the type of number we want to enter, the type of value we want to enter. We will have to change our functions accordingly. What are the functions? One is next for the word. Nextline is with spaces. If you want to take the whole paragraph, the whole sentence, the whole multi-word sentence. Nextint is for integer. Similarly, float is for floating value. Let's say we have to enter the price. Is equal to sc.nextfloat What is the method to write? Very easy way to remember. Next we know. The second word after that has the first letter capital. Float is float's F capital. Int is int's I capital. Line is line's L capital. And in this way we can print our price. Now we have entered. First we have to enter a number. After that we have to enter a floating value. Like 3.14 So again 3.14 echoed and came to us. Printed and came. Now how many types of input functions do we have? There are many input functions. Among these, the most basic next, nextline, nextint. We have read all three. These three are going to be used the most. After that, if you want to enter byte type data, you can use nextbyte. If you want to do float type, you can use nextfloat. If you want to do double type, you can use nextdouble. Next you can use boolean. Next you can use short. And nextlong can be used. Whichever type of input we want to take, we can use the same type of function. If you want to take simply double type data, we will write sc.nextdouble. And we will store it in a double type variable. I want you to do a little experimentation with this. Try these last three with these three. You are printing each value by taking input. We will do some things ourselves. A little error will come. Then we will learn a little bit about what is Java programming. And you have to try to solve the errors yourself. Mostly the meaning of the errors is understood there. And the best way to tell in any programming language. If you have a small error. Then simply copy that error and paste it on Google. Google will tell us the best way to solve that error. You will see a site in coding again and again. Whenever you are googling things, you will be googling errors. Its name is Stack Overflow. This site is called Stack Overflow. In which there are a lot of errors. There are a lot of problems. You will get solutions for them. It is a very beautiful site. Developers and engineers are solving the questions here. You can post your queries for free. People will help you. You will get answers to your questions. You will get solutions for errors. And now whatever Java we are learning. In the first 3-4 years of your programming. Maybe you have an error. Which no one posted on Stack Overflow. Because everyone gets the same type of errors in coding. Because there are machines. We will miss things a lot. So the same errors come. You will get some solution. When we go to Chrome and learn a little bit. So all the errors, problems, and obstacles. Do not worry while writing code. They will teach us a lot about coding and programming."
+}

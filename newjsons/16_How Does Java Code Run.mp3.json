@@ -1,0 +1,96 @@
+{
+    "chunks": [
+        {
+            "number": "16",
+            "title": "How Does Java Code Run",
+            "start": 0.0,
+            "end": 23.5,
+            "text": " Now in this class we are going to talk about how our java code actually runs.  If you remember, we had installed a software called JDK i.e. Java Development Kit in our system.  Now this Java Development Kit has a lot of development tools that are there to help us.  But we don't have to pay attention to them.  We have to pay attention to this JRE."
+        },
+        {
+            "number": "16",
+            "title": "How Does Java Code Run",
+            "start": 23.5,
+            "end": 52.0,
+            "text": " JRE is Java Runtime Environment.  This is a module of Java Development Kit which has a virtual machine and some libraries.  We don't have to get into their meaning.  We just have to visualize in this way that JRE is a subpart of Java Runtime Environment.  It has a lot of tools that are available for our help."
+        },
+        {
+            "number": "16",
+            "title": "How Does Java Code Run",
+            "start": 52.0,
+            "end": 74.0,
+            "text": " With the help of these tools, our java code runs.  If we see the sequence with which our java code runs, then what happens first?  First of all, whatever code we write is saved in a file.  And to save it, we use .java extension.  Like we wrote the name of our file as javabasics.java."
+        },
+        {
+            "number": "16",
+            "title": "How Does Java Code Run",
+            "start": 74.0,
+            "end": 88.0,
+            "text": " So this is our file.  We also call this our source code.  Source code means the code that we have written like a programmer or a coder.  This is called a compiler.  Compiler is a program that is available in the Java Development Kit."
+        },
+        {
+            "number": "16",
+            "title": "How Does Java Code Run",
+            "start": 88.0,
+            "end": 106.0,
+            "text": " You can understand this compiler as a system or a black box.  Or you can think of it as a code that someone else wrote.  Now this code is given to you inbuilt in JDK.  What does this compiler do?  This compiler takes the source code and converts it into byte code."
+        },
+        {
+            "number": "16",
+            "title": "How Does Java Code Run",
+            "start": 106.0,
+            "end": 121.0,
+            "text": " This is a changed form of this source code.  It just changes the form of the code.  Now with .java, a file of .class extension is also created in your system.  The file we call byte code.  The form of our code changes in byte code."
+        },
+        {
+            "number": "16",
+            "title": "How Does Java Code Run",
+            "start": 121.0,
+            "end": 137.0,
+            "text": " And after that, java virtual machine is also a system.  What does it do?  It takes this byte code and converts it into native code.  Native code means if you are working on windows,  then a different type of native code will be produced for you."
+        },
+        {
+            "number": "16",
+            "title": "How Does Java Code Run",
+            "start": 137.0,
+            "end": 155.0,
+            "text": " If we are working on mac, then a different type of native code.  If we are working on Linux operating system, then a different type of native code will be produced.  So whichever machine we are working on,  according to that, this byte code will be converted into native code in a different way.  Because of this reason, Java is called a portable language."
+        },
+        {
+            "number": "16",
+            "title": "How Does Java Code Run",
+            "start": 155.0,
+            "end": 171.0,
+            "text": " Portable language means you can write Java code in any machine.  That is, you can write it in windows, mac, and linux.  But after writing that code, when it is converted into byte code,  then it will run anywhere.  You can run it in another system."
+        },
+        {
+            "number": "16",
+            "title": "How Does Java Code Run",
+            "start": 171.0,
+            "end": 184.0,
+            "text": " For C++ code, this is not true.  That is why C++ is not a portable language.  But Java is a portable language.  Now the steps we have seen, when the source code is converted into byte code,  we call it compilation."
+        },
+        {
+            "number": "16",
+            "title": "How Does Java Code Run",
+            "start": 184.0,
+            "end": 201.0,
+            "text": " The code is compiled, which is compiled by a compiler.  At this compilation stage, if there are some errors in the code,  then the compiler tells us that you have made these errors, you should fix them.  So we fix it and run it again.  Once it is converted into byte code, then what happens?"
+        },
+        {
+            "number": "16",
+            "title": "How Does Java Code Run",
+            "start": 201.0,
+            "end": 218.0,
+            "text": " After that, there is execution, which is called Java virtual machine.  In this execution, this byte code is converted into native code.  Native code 0, 1, it is like your machine code,  which only machines can understand, we cannot understand.  And after that, this code is executed."
+        },
+        {
+            "number": "16",
+            "title": "How Does Java Code Run",
+            "start": 218.0,
+            "end": 227.0,
+            "text": " So there are two stages behind running any code.  The first stage is our compilation stage.  The second stage is our execution stage."
+        }
+    ],
+    "text": " Now in this class we are going to talk about how our java code actually runs. If you remember, we had installed a software called JDK i.e. Java Development Kit in our system. Now this Java Development Kit has a lot of development tools that are there to help us. But we don't have to pay attention to them. We have to pay attention to this JRE. JRE is Java Runtime Environment. This is a module of Java Development Kit which has a virtual machine and some libraries. We don't have to get into their meaning. We just have to visualize in this way that JRE is a subpart of Java Runtime Environment. It has a lot of tools that are available for our help. With the help of these tools, our java code runs. If we see the sequence with which our java code runs, then what happens first? First of all, whatever code we write is saved in a file. And to save it, we use .java extension. Like we wrote the name of our file as javabasics.java. So this is our file. We also call this our source code. Source code means the code that we have written like a programmer or a coder. This is called a compiler. Compiler is a program that is available in the Java Development Kit. You can understand this compiler as a system or a black box. Or you can think of it as a code that someone else wrote. Now this code is given to you inbuilt in JDK. What does this compiler do? This compiler takes the source code and converts it into byte code. This is a changed form of this source code. It just changes the form of the code. Now with .java, a file of .class extension is also created in your system. The file we call byte code. The form of our code changes in byte code. And after that, java virtual machine is also a system. What does it do? It takes this byte code and converts it into native code. Native code means if you are working on windows, then a different type of native code will be produced for you. If we are working on mac, then a different type of native code. If we are working on Linux operating system, then a different type of native code will be produced. So whichever machine we are working on, according to that, this byte code will be converted into native code in a different way. Because of this reason, Java is called a portable language. Portable language means you can write Java code in any machine. That is, you can write it in windows, mac, and linux. But after writing that code, when it is converted into byte code, then it will run anywhere. You can run it in another system. For C++ code, this is not true. That is why C++ is not a portable language. But Java is a portable language. Now the steps we have seen, when the source code is converted into byte code, we call it compilation. The code is compiled, which is compiled by a compiler. At this compilation stage, if there are some errors in the code, then the compiler tells us that you have made these errors, you should fix them. So we fix it and run it again. Once it is converted into byte code, then what happens? After that, there is execution, which is called Java virtual machine. In this execution, this byte code is converted into native code. Native code 0, 1, it is like your machine code, which only machines can understand, we cannot understand. And after that, this code is executed. So there are two stages behind running any code. The first stage is our compilation stage. The second stage is our execution stage."
+}

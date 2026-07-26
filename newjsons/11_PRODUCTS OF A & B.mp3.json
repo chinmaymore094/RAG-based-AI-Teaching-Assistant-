@@ -1,0 +1,54 @@
+{
+    "chunks": [
+        {
+            "number": "11",
+            "title": "PRODUCTS OF A & B",
+            "start": 0.0,
+            "end": 22.88,
+            "text": " Next question is what is product of A and B?  A multiplied by B  So how to calculate product of two numbers?  Like math has sum and product, same way Java has sum and product  Here instead of multiplying we put asterisk in Java"
+        },
+        {
+            "number": "11",
+            "title": "PRODUCTS OF A & B",
+            "start": 22.88,
+            "end": 52.879999999999995,
+            "text": " So first we have to make our scanner object  Then we will take input A using sc.next int  Then we will take input B using sc.next int  Then we will take product of both of them and make a variable  Integer type of product is equal to A multiplied by B"
+        },
+        {
+            "number": "11",
+            "title": "PRODUCTS OF A & B",
+            "start": 52.96,
+            "end": 72.48,
+            "text": " And finally we will print the value of our product  So we have to write the same code as we wrote for sum  Here instead of sum we will take product  And instead of plus we will write multiply and print the same product  Now let's write code directly for this"
+        },
+        {
+            "number": "11",
+            "title": "PRODUCTS OF A & B",
+            "start": 72.48,
+            "end": 91.68,
+            "text": " In fact, let's change our old code  For us, the scanner line will be constant  We have to take input A and B  But this time we don't have to calculate sum  This time we have to do int product is equal to A multiplied by B"
+        },
+        {
+            "number": "11",
+            "title": "PRODUCTS OF A & B",
+            "start": 91.68,
+            "end": 107.36,
+            "text": " So this is the same asterisk sign which we used earlier  As soon as we use this, we get the product  Means A multiplied by B will be calculated first  And then it will be stored in the product  And now we will print the product"
+        },
+        {
+            "number": "11",
+            "title": "PRODUCTS OF A & B",
+            "start": 107.36,
+            "end": 118.16000000000001,
+            "text": " So let's save it and run it  So first of all, we enter A  We entered 10  We entered B  We entered 5"
+        },
+        {
+            "number": "11",
+            "title": "PRODUCTS OF A & B",
+            "start": 118.16000000000001,
+            "end": 122.88000000000001,
+            "text": " And what is the product?  10 multiplied by 5 which is equal to 50"
+        }
+    ],
+    "text": " Next question is what is product of A and B? A multiplied by B So how to calculate product of two numbers? Like math has sum and product, same way Java has sum and product Here instead of multiplying we put asterisk in Java So first we have to make our scanner object Then we will take input A using sc.next int Then we will take input B using sc.next int Then we will take product of both of them and make a variable Integer type of product is equal to A multiplied by B And finally we will print the value of our product So we have to write the same code as we wrote for sum Here instead of sum we will take product And instead of plus we will write multiply and print the same product Now let's write code directly for this In fact, let's change our old code For us, the scanner line will be constant We have to take input A and B But this time we don't have to calculate sum This time we have to do int product is equal to A multiplied by B So this is the same asterisk sign which we used earlier As soon as we use this, we get the product Means A multiplied by B will be calculated first And then it will be stored in the product And now we will print the product So let's save it and run it So first of all, we enter A We entered 10 We entered B We entered 5 And what is the product? 10 multiplied by 5 which is equal to 50"
+}

@@ -1,0 +1,96 @@
+{
+    "chunks": [
+        {
+            "number": "4",
+            "title": "Print A Pattern",
+            "start": 0.0,
+            "end": 17.0,
+            "text": " Now we are going to solve a very basic question based on output  In this question we have to print this given pattern  Let's observe the pattern first  In the first line we have to print 4 stars  How will we print these stars?"
+        },
+        {
+            "number": "4",
+            "title": "Print A Pattern",
+            "start": 17.0,
+            "end": 34.0,
+            "text": " For stars we will use asterisk  There is a key of asterisk on our keyboard  We will be reading it as a star  In the first line we have to print 4 stars  In the second line we have to print 3 stars"
+        },
+        {
+            "number": "4",
+            "title": "Print A Pattern",
+            "start": 34.0,
+            "end": 51.0,
+            "text": " In the third line we have to print 2 stars  In the fourth line we have to print 1 star  What will be the process of doing this?  In the first line we will be writing system.out.println  For that I have taken short form syso"
+        },
+        {
+            "number": "4",
+            "title": "Print A Pattern",
+            "start": 51.0,
+            "end": 69.0,
+            "text": " When you are typing in your keyboard  We have to type the whole system.out.println  I have just written it as syso  What will we do in system.out.println?  First we will type first asterisk, then second star, third star and fourth star"
+        },
+        {
+            "number": "4",
+            "title": "Print A Pattern",
+            "start": 69.0,
+            "end": 87.0,
+            "text": " And here the function we have to use  That function will be println  If we use print function then next line will not come  Means all the stars will be printed in same line  So we don't have to use this, we have to use println"
+        },
+        {
+            "number": "4",
+            "title": "Print A Pattern",
+            "start": 87.0,
+            "end": 107.0,
+            "text": " In the next line we will again type system.out.println  And in that we will print 3 stars  In the third line we will again type system.out.println  And here we will write 2 stars  And finally we will type system.out.println"
+        },
+        {
+            "number": "4",
+            "title": "Print A Pattern",
+            "start": 107.0,
+            "end": 126.0,
+            "text": " And here we will print a single star  We have to write this same code in our code editor  Because of this in the first line 4 stars will be printed  Then 3 stars, then 2 stars and finally a single star  To print our pattern we will first write our first line"
+        },
+        {
+            "number": "4",
+            "title": "Print A Pattern",
+            "start": 126.0,
+            "end": 143.0,
+            "text": " System.out.println  In this we will print 4 stars  Next we will type system.out.println  And 3 stars  In the third line we will type system.out.println"
+        },
+        {
+            "number": "4",
+            "title": "Print A Pattern",
+            "start": 143.0,
+            "end": 155.0,
+            "text": " And 2 stars  And finally in the last line we will type  System.out.println  And a single star  Let's save this"
+        },
+        {
+            "number": "4",
+            "title": "Print A Pattern",
+            "start": 155.0,
+            "end": 170.0,
+            "text": " And you must have noticed that we have used println  Because we need a next line after printing everything  After saving this we will run  Here we will type java  javabasics.java"
+        },
+        {
+            "number": "4",
+            "title": "Print A Pattern",
+            "start": 170.0,
+            "end": 183.0,
+            "text": " And our pattern is printed  In which in the beginning there are 4 stars  Then 3 stars, then 2 stars and finally a single star  If I want then instead of star I can print at the rate  Then I can print that also"
+        },
+        {
+            "number": "4",
+            "title": "Print A Pattern",
+            "start": 183.0,
+            "end": 201.0,
+            "text": " Simply by changing my system.out.println statement  Now we have only printed this pattern  In java fundamentals we will study loops concept  After which we will print many patterns  We will print squares, triangles, rectangles"
+        },
+        {
+            "number": "4",
+            "title": "Print A Pattern",
+            "start": 201.0,
+            "end": 214.0,
+            "text": " In fact we will print butterflies  It will be a magical process to do all those things  But the basic of it  The beginning of it is from here  Means from print statement"
+        }
+    ],
+    "text": " Now we are going to solve a very basic question based on output In this question we have to print this given pattern Let's observe the pattern first In the first line we have to print 4 stars How will we print these stars? For stars we will use asterisk There is a key of asterisk on our keyboard We will be reading it as a star In the first line we have to print 4 stars In the second line we have to print 3 stars In the third line we have to print 2 stars In the fourth line we have to print 1 star What will be the process of doing this? In the first line we will be writing system.out.println For that I have taken short form syso When you are typing in your keyboard We have to type the whole system.out.println I have just written it as syso What will we do in system.out.println? First we will type first asterisk, then second star, third star and fourth star And here the function we have to use That function will be println If we use print function then next line will not come Means all the stars will be printed in same line So we don't have to use this, we have to use println In the next line we will again type system.out.println And in that we will print 3 stars In the third line we will again type system.out.println And here we will write 2 stars And finally we will type system.out.println And here we will print a single star We have to write this same code in our code editor Because of this in the first line 4 stars will be printed Then 3 stars, then 2 stars and finally a single star To print our pattern we will first write our first line System.out.println In this we will print 4 stars Next we will type system.out.println And 3 stars In the third line we will type system.out.println And 2 stars And finally in the last line we will type System.out.println And a single star Let's save this And you must have noticed that we have used println Because we need a next line after printing everything After saving this we will run Here we will type java javabasics.java And our pattern is printed In which in the beginning there are 4 stars Then 3 stars, then 2 stars and finally a single star If I want then instead of star I can print at the rate Then I can print that also Simply by changing my system.out.println statement Now we have only printed this pattern In java fundamentals we will study loops concept After which we will print many patterns We will print squares, triangles, rectangles In fact we will print butterflies It will be a magical process to do all those things But the basic of it The beginning of it is from here Means from print statement"
+}

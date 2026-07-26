@@ -1,0 +1,425 @@
+{
+    "chunks": [
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 0.0,
+            "end": 22.5,
+            "text": " The first thing we are going to learn in Java is to take output  We can think of Java's code as a black box  If we write a code in this black box  This box will take some input and some output  Suppose we search on Google"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 22.8,
+            "end": 48.1,
+            "text": " We have an option to search on Google search  The input we have typed is called input  When Google search returns the meaning of the input  For example, if we search for hello and Google search returns the meaning of hello  That is called output"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 48.1,
+            "end": 71.3,
+            "text": " There is another code behind Google search  That code took your hello as input and returned the meaning of it as output  This is a very basic example of what your Java code can do  We give some input in Java code  Code works with it and returns the final output"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 71.3,
+            "end": 85.8,
+            "text": " In this series, we will go a little backwards  First, we will learn how to show output  Then we will learn how things work in code  What are the basic units of our code  After that, we will learn how code actually takes input"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 85.8,
+            "end": 102.1,
+            "text": " First, let's talk about output  We have already written a small line for output  This line is very important in Java  In line, it is written system.out.print()  Then there are parentheses"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 102.1,
+            "end": 114.3,
+            "text": " Then it is written hello world  How is hello world written?  In these quotes  Then we have written a semicolon  For now, let's ignore this system.out"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 114.3,
+            "end": 131.3,
+            "text": " Let's talk about print  Print is a function  It is a magic button that works by pressing it  By writing print, anything that we want to print on the screen gets printed  For example, here we want to print hello world on the screen"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 131.3,
+            "end": 149.3,
+            "text": " Which is our output  When will it get printed?  We have written this in double quotes  After print, whatever we write in double quotes gets printed on the screen  We have finished this line with a semicolon"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 149.3,
+            "end": 162.8,
+            "text": " For example, if we write an English line  This is a line  After writing the line, we will always use a period sign  We will use a terminator  Not a gun terminator"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 162.8,
+            "end": 174.8,
+            "text": " English terminator is a dot sign  Which means that we have finished the line  If we write a Hindi line  I am  After this line, we will use a full stop"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 174.8,
+            "end": 190.8,
+            "text": " This shows that our Hindi line is finished  Similarly, in Java, one of our lines is finished  To tell this, we use this terminator  This is called a statement terminator  This is a lot of theory"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 190.8,
+            "end": 204.8,
+            "text": " Now, we will see how the output comes out of the file we made in the code editor  We had written a class in our code  We had made a main function  We are going to write our output line in this  Which is a system"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 204.8,
+            "end": 218.8,
+            "text": " We have to give special attention that the S of system should be capital  After that, the out we are writing should be small  After that, the print we are going to write should be small  After that, we will put a parenthesis  Double quotes in the parenthesis"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 218.8,
+            "end": 232.8,
+            "text": " We will write that thing in the double quotes  We have to print hello world  And then we will put our statement terminator  So what will this whole line do  In our output, that is, on our console window"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 232.8,
+            "end": 245.8,
+            "text": " It will print us hello world  We save this  And go down and execute our program  First of all, we are going to enter in our folder  In which we had made our java file"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 246.8,
+            "end": 263.8,
+            "text": " So we will write desktop  We have to go to our desktop  Our java programming language file  Let's do things clear  Now how will we run this code"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 263.8,
+            "end": 280.8,
+            "text": " First of all, we are going to compile this code  To compile, we have to write javac  So here we are calling java compiler  After that we write the name of our file  javabasics.java"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 281.8,
+            "end": 293.8,
+            "text": " So from here we have compiled our file  And now we will run our code  So we will write java  So this has been printed for us  Hello world"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 293.8,
+            "end": 305.8,
+            "text": " That is, the thing we wrote here  Hello world  It has been printed on our screen for us  Now here if I want to write something else instead of hello world  Suppose I want to write hello Shraddha"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 305.8,
+            "end": 316.8,
+            "text": " So I save this  Run it  What has been printed for me  Hello Shraddha  And you must have noticed that I have not compiled it again in VS Code"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 316.8,
+            "end": 329.8,
+            "text": " Because here in this code editor  As you write java, it automatically compiles and runs again  So we don't have to compile again and again  But if you are using any other code editor  Or on any online editor"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 329.8,
+            "end": 339.8,
+            "text": " Where the option of compile is given separately  So there you will have to compile first  Then you will have to run  Suppose instead of hello  If I want to write something else completely"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 339.8,
+            "end": 354.8,
+            "text": " 12345  So this will also be printed from my code  What was printed? 12345  Now in some people's code editors  The percentage sign must be coming at the end"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 354.8,
+            "end": 365.8,
+            "text": " This percentage sign is coming because  We have not given any ending line character  But if it is not coming in any of them  Then this character is coming  So just ignore it, there is nothing to worry about"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 365.8,
+            "end": 379.8,
+            "text": " We just have to pay attention to whatever is being printed for us on the screen  So what did we do here  Here we saw that whatever we write in double quotes  Everything is printed on our screen  What do we have to write outside"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 379.8,
+            "end": 392.8,
+            "text": " We have to call our magic button outside  What is the magic button  System.out.print  And this print is a function that we are calling again and again  If I remove my statement terminator from the statement"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 392.8,
+            "end": 403.8,
+            "text": " And after that I try to save and run this code  Then what will I get  I will get an error  Error is saying that my statement terminator was expected  Where was it expected?"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 403.8,
+            "end": 417.8,
+            "text": " It was expected after this line  So this compilation failed error came  That's why I have to put my statement terminator at the end of this line  So I saved it  And again I compiled and run it"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 417.8,
+            "end": 429.8,
+            "text": " So this time the code was run successfully  So when you are running your code for the first time  So it is possible that you have written capital P  We have written small S  We have written small S"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 429.8,
+            "end": 441.8,
+            "text": " We have written capital Main  So the errors like this  If you read it here, you will understand  So if there are any errors like this  We can fix them together"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 441.8,
+            "end": 453.8,
+            "text": " Now let's see a special thing here  I have printed hello world  Suppose I want to print hello world three times  So what I did  I wrote this same print statement three times in my code"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 453.8,
+            "end": 474.8,
+            "text": " So three lines came in my code  If I want to run it again  So what will happen  First hello world will be printed for me  Hello world will be printed again"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 474.8,
+            "end": 487.8,
+            "text": " After that hello world will be printed again  And all these things are printed in the same line  But I want my hello world in different lines  So what I have to do for that  Instead of this print, I have to add LN here"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 487.8,
+            "end": 501.8,
+            "text": " LN means it's used for next line  As soon as I print LN here  Similarly what will my code do  After printing this thing  My code will give a space of a line"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 501.8,
+            "end": 510.8,
+            "text": " Then it will print this line  And because LN is here  So what it will do  After printing this hello world  It will give a space of a line"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 510.8,
+            "end": 520.8,
+            "text": " Then it will come here  LN is here too  So it will print hello world again  And again it will give a space of a line  In the output console"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 520.8,
+            "end": 531.8,
+            "text": " Let's save and check  This time what happened in my hello world print  Hello world came  Then a space of a line came  Next output will come in the next line"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 531.8,
+            "end": 540.8,
+            "text": " Then again hello world came  Then again next line  And again hello world  So there are two functions of print  One is print"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 540.8,
+            "end": 551.8,
+            "text": " In which next line is not given after output  And the other is print LN  In which line is given after output  Now this next line we have given  Let's visualize it a little more"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 551.8,
+            "end": 560.8,
+            "text": " Instead of this LN  I could have used one more thing  What thing?  I could have written backslash  On your right side of the keyboard"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 560.8,
+            "end": 570.8,
+            "text": " You will see backslash  This slash starts from left and ends at right  And then we write N  And it will automatically see you  Highlighted in different color"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 570.8,
+            "end": 581.8,
+            "text": " We call this backslash N  Or next line  Here same thing  And if I save and run it  So what will happen?"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 581.8,
+            "end": 594.8,
+            "text": " So I have got some output  Here  But I have to remove LN  Let's clear this  So what is the output I got?"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 594.8,
+            "end": 601.8,
+            "text": " Hello world and then next line  Hello world and then next line  And then again hello world  How did this happen?  This backslash N"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 601.8,
+            "end": 616.8,
+            "text": " We put it anywhere in our sentence  From there it gives a next line  That is, if I had written another hello world after this  And I save this  So first this hello world would have been printed"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 616.8,
+            "end": 626.8,
+            "text": " Which was printed in the first line  After that comes a next line  So the space of the next line came  After that my hello world would have been printed  Which was printed here"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 626.8,
+            "end": 636.8,
+            "text": " After that there is no next line  Because I did not use println now  So the next hello world was printed in the same line  And finally my last hello world was printed  In this line"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 636.8,
+            "end": 647.8,
+            "text": " If I remove both these lines  And now I see my backslash  So here  After this hello  If I bring another backslash"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 647.8,
+            "end": 657.8,
+            "text": " Let's save this and clear it  Run it again  So what will happen?  First print will be hello world  Here"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 657.8,
+            "end": 668.8,
+            "text": " After that we gave the next line  So all the rest of the output will go to the next line  After that print will be hello  Which was printed here  After that backslash N again"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 668.8,
+            "end": 678.8,
+            "text": " That is, all the output in the next line  So in the next line, first print will be  A small space  And after that print will be world  So here came a space"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 678.8,
+            "end": 689.8,
+            "text": " And after that came world  So we have seen three ways to print the output  Let's summarize all three  We have discussed three types of output in java  The first of these is print"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 689.8,
+            "end": 705.8,
+            "text": " That is, we write a line  System.out.print  And whatever output we write in it  It is printed on our screen  These double quotes"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 705.8,
+            "end": 716.8,
+            "text": " That is, these quotes  We call them a string  String means a paragraph  Which is shown on our screen  So this is a string"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 716.8,
+            "end": 730.8,
+            "text": " Which is printed on our screen  The second method we saw was println  What do we write for println?  For println we write  System.out.println"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 730.8,
+            "end": 740.8,
+            "text": " And in println  We write the same thing  Which we have to print  So what will happen this time  Whatever output will be due to ln"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 740.8,
+            "end": 750.8,
+            "text": " All our next series of output  Will be printed in the next line  And the third is backslash n  Backslash n and println both do the same thing  Backslash n wherever it comes"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 750.8,
+            "end": 760.8,
+            "text": " The output ahead of it  Shifts inside the next line  So whenever we need to print any output  We can use any combination of these three  For now"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 760.8,
+            "end": 770.8,
+            "text": " What is this system?  What is print?  We don't have to worry much about it  We just have to remember  Whenever we have to print something on the screen"
+        },
+        {
+            "number": "3",
+            "title": "Output In Java",
+            "start": 770.8,
+            "end": 776.8,
+            "text": " We have to write these lines  And in double quotes  We can write whatever we want"
+        }
+    ],
+    "text": " The first thing we are going to learn in Java is to take output We can think of Java's code as a black box If we write a code in this black box This box will take some input and some output Suppose we search on Google We have an option to search on Google search The input we have typed is called input When Google search returns the meaning of the input For example, if we search for hello and Google search returns the meaning of hello That is called output There is another code behind Google search That code took your hello as input and returned the meaning of it as output This is a very basic example of what your Java code can do We give some input in Java code Code works with it and returns the final output In this series, we will go a little backwards First, we will learn how to show output Then we will learn how things work in code What are the basic units of our code After that, we will learn how code actually takes input First, let's talk about output We have already written a small line for output This line is very important in Java In line, it is written system.out.print() Then there are parentheses Then it is written hello world How is hello world written? In these quotes Then we have written a semicolon For now, let's ignore this system.out Let's talk about print Print is a function It is a magic button that works by pressing it By writing print, anything that we want to print on the screen gets printed For example, here we want to print hello world on the screen Which is our output When will it get printed? We have written this in double quotes After print, whatever we write in double quotes gets printed on the screen We have finished this line with a semicolon For example, if we write an English line This is a line After writing the line, we will always use a period sign We will use a terminator Not a gun terminator English terminator is a dot sign Which means that we have finished the line If we write a Hindi line I am After this line, we will use a full stop This shows that our Hindi line is finished Similarly, in Java, one of our lines is finished To tell this, we use this terminator This is called a statement terminator This is a lot of theory Now, we will see how the output comes out of the file we made in the code editor We had written a class in our code We had made a main function We are going to write our output line in this Which is a system We have to give special attention that the S of system should be capital After that, the out we are writing should be small After that, the print we are going to write should be small After that, we will put a parenthesis Double quotes in the parenthesis We will write that thing in the double quotes We have to print hello world And then we will put our statement terminator So what will this whole line do In our output, that is, on our console window It will print us hello world We save this And go down and execute our program First of all, we are going to enter in our folder In which we had made our java file So we will write desktop We have to go to our desktop Our java programming language file Let's do things clear Now how will we run this code First of all, we are going to compile this code To compile, we have to write javac So here we are calling java compiler After that we write the name of our file javabasics.java So from here we have compiled our file And now we will run our code So we will write java So this has been printed for us Hello world That is, the thing we wrote here Hello world It has been printed on our screen for us Now here if I want to write something else instead of hello world Suppose I want to write hello Shraddha So I save this Run it What has been printed for me Hello Shraddha And you must have noticed that I have not compiled it again in VS Code Because here in this code editor As you write java, it automatically compiles and runs again So we don't have to compile again and again But if you are using any other code editor Or on any online editor Where the option of compile is given separately So there you will have to compile first Then you will have to run Suppose instead of hello If I want to write something else completely 12345 So this will also be printed from my code What was printed? 12345 Now in some people's code editors The percentage sign must be coming at the end This percentage sign is coming because We have not given any ending line character But if it is not coming in any of them Then this character is coming So just ignore it, there is nothing to worry about We just have to pay attention to whatever is being printed for us on the screen So what did we do here Here we saw that whatever we write in double quotes Everything is printed on our screen What do we have to write outside We have to call our magic button outside What is the magic button System.out.print And this print is a function that we are calling again and again If I remove my statement terminator from the statement And after that I try to save and run this code Then what will I get I will get an error Error is saying that my statement terminator was expected Where was it expected? It was expected after this line So this compilation failed error came That's why I have to put my statement terminator at the end of this line So I saved it And again I compiled and run it So this time the code was run successfully So when you are running your code for the first time So it is possible that you have written capital P We have written small S We have written small S We have written capital Main So the errors like this If you read it here, you will understand So if there are any errors like this We can fix them together Now let's see a special thing here I have printed hello world Suppose I want to print hello world three times So what I did I wrote this same print statement three times in my code So three lines came in my code If I want to run it again So what will happen First hello world will be printed for me Hello world will be printed again After that hello world will be printed again And all these things are printed in the same line But I want my hello world in different lines So what I have to do for that Instead of this print, I have to add LN here LN means it's used for next line As soon as I print LN here Similarly what will my code do After printing this thing My code will give a space of a line Then it will print this line And because LN is here So what it will do After printing this hello world It will give a space of a line Then it will come here LN is here too So it will print hello world again And again it will give a space of a line In the output console Let's save and check This time what happened in my hello world print Hello world came Then a space of a line came Next output will come in the next line Then again hello world came Then again next line And again hello world So there are two functions of print One is print In which next line is not given after output And the other is print LN In which line is given after output Now this next line we have given Let's visualize it a little more Instead of this LN I could have used one more thing What thing? I could have written backslash On your right side of the keyboard You will see backslash This slash starts from left and ends at right And then we write N And it will automatically see you Highlighted in different color We call this backslash N Or next line Here same thing And if I save and run it So what will happen? So I have got some output Here But I have to remove LN Let's clear this So what is the output I got? Hello world and then next line Hello world and then next line And then again hello world How did this happen? This backslash N We put it anywhere in our sentence From there it gives a next line That is, if I had written another hello world after this And I save this So first this hello world would have been printed Which was printed in the first line After that comes a next line So the space of the next line came After that my hello world would have been printed Which was printed here After that there is no next line Because I did not use println now So the next hello world was printed in the same line And finally my last hello world was printed In this line If I remove both these lines And now I see my backslash So here After this hello If I bring another backslash Let's save this and clear it Run it again So what will happen? First print will be hello world Here After that we gave the next line So all the rest of the output will go to the next line After that print will be hello Which was printed here After that backslash N again That is, all the output in the next line So in the next line, first print will be A small space And after that print will be world So here came a space And after that came world So we have seen three ways to print the output Let's summarize all three We have discussed three types of output in java The first of these is print That is, we write a line System.out.print And whatever output we write in it It is printed on our screen These double quotes That is, these quotes We call them a string String means a paragraph Which is shown on our screen So this is a string Which is printed on our screen The second method we saw was println What do we write for println? For println we write System.out.println And in println We write the same thing Which we have to print So what will happen this time Whatever output will be due to ln All our next series of output Will be printed in the next line And the third is backslash n Backslash n and println both do the same thing Backslash n wherever it comes The output ahead of it Shifts inside the next line So whenever we need to print any output We can use any combination of these three For now What is this system? What is print? We don't have to worry much about it We just have to remember Whenever we have to print something on the screen We have to write these lines And in double quotes We can write whatever we want"
+}
