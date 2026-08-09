@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# VS Code settings
+.vscode/
+
+# Generated audio/video files
+audios_mp3/
+Videos/
+
+# Generated JSON/data
+jsons/
+newsjson/
+
+# Unused files
+unused/
+
+# Generated embeddings
+*.joblib
+
+# Environment variables / secrets
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
