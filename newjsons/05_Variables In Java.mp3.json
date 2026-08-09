@@ -1,0 +1,278 @@
+{
+    "chunks": [
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 0.0,
+            "end": 15.0,
+            "text": " Now we are going to talk about variables in Java  and it is a very good concept when we talk about beginners  Every programming language has its own variables  What is the meaning of saying variables in Java?  We must have read variables in Maths"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 15.0,
+            "end": 31.0,
+            "text": " Like if we were given a problem in Maths  Suppose we are given a rectangle  whose one side is A and the other side is B  So there can be some value of A and some value of B  In Maths, this A and B are called variables"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 31.0,
+            "end": 48.0,
+            "text": " In English, a variable means something whose value can change  So in Java, variables are similar  They are containers whose value can change  Like if we were given a rectangle  and if the length of its sides is defined"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 48.0,
+            "end": 67.0,
+            "text": " Then we have taken A as 10 and B as 5  And if we have to find the perimeter of this rectangle  Then its formula is 2 multiplied by A plus B  Now in this expression, A and B are variables  That means their value can change"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 67.0,
+            "end": 86.0,
+            "text": " If tomorrow, I am given a square instead of this rectangle  In which one side is A is equal to 10 and the other side is B is equal to 10  Then the value of B will change here  If we are given 25 and 25 instead of 10  Then the value of both will change here"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 86.0,
+            "end": 106.0,
+            "text": " So A and B are variables whose value can change  There are other types of things in Java  Like 2, its value will always be 2  Its value will never be 4, 10, A, B, C  So such values which are same and universal"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 106.0,
+            "end": 118.0,
+            "text": " We call them literals  There are many literals in Java  Like 1, 2, 3, 4, 5, 0  All these numbers are literals  If we talk about characters"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 118.0,
+            "end": 132.0,
+            "text": " Then we have used single quote for characters  Character D or at the rate  Or the asterisks we have seen  Their values never change  Because their values are universal and we know"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 132.0,
+            "end": 150.0,
+            "text": " So we call them character literals  So in Java, there can be 2 types of units  One is our literals and other is our variables  Now how do we define these variables  Like what can we do with math variables"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 150.0,
+            "end": 176.0,
+            "text": " We can write A is equal to 10, B is equal to 10, C is equal to 10 or C is equal to 5  To define Java variables, we have to write their type first  Means we have to tell Java what type of variable it is  For now, we will study the type and type of variables later  For now, we have to write int for our integers"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 176.0,
+            "end": 186.0,
+            "text": " First we have to write int  Then we write the name of our variable  Here our variable name is A  Then we write its value  Means A's value is 10"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 186.0,
+            "end": 201.0,
+            "text": " And finally our statement terminator is semi-golden  Similarly, we have to define other variable  For that, we will write int B is equal to 5  So here this is the name of my variable  And this is the value of my variable"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 201.0,
+            "end": 219.0,
+            "text": " And by writing is equal to, I have assigned the value of that variable in the name  And the names of these variables  A, B, C or the names of our classes  Like we have given the name of our class as Java basics  Or the names of our functions"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 219.0,
+            "end": 233.0,
+            "text": " Like our main function which we write every time  Our print function from which we get things printed  Or our println function  All these names in Java  We call them as identifier"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 235.0,
+            "end": 249.0,
+            "text": " So these A and B are the names of our identifiers or variables  Now whenever we write a variable statement  We make a variable in Java  What is inside the memory?  Java has its own memory"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 249.0,
+            "end": 261.0,
+            "text": " What does it mean?  Like we have earth  People make plots on earth  And make their house on that plot  And their house has its own address"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 261.0,
+            "end": 278.0,
+            "text": " Similarly, all the information we store in Java  All that information is stored in memory  How can we visualize it?  This is the memory of Java  There are small blocks inside this memory"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 278.0,
+            "end": 293.0,
+            "text": " Like we have cut small plots on earth  Similarly, there are small blocks  Now as I have defined a variable in memory  Int a is equal to 10  Similarly, a block is reserved in memory"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 293.0,
+            "end": 305.0,
+            "text": " To which we have given the name of our variable  And what value is stored inside it?  The value of our variable is stored inside it  Which is 10  If I define another variable"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 305.0,
+            "end": 315.0,
+            "text": " Int b is equal to 5  Now what happens?  A block is formed inside the memory  Inside that, we have stored 5  And we have given its name as b"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 315.0,
+            "end": 327.0,
+            "text": " Now I can make a third variable  Int c is equal to 25  What will happen with this?  A new block will be reserved inside the memory  Whose name will be c"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 327.0,
+            "end": 337.0,
+            "text": " And we will store its value as 25  And not only numbers  If I want to store someone's name  Like I want to store someone's name  Now I have to ignore the string"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 337.0,
+            "end": 350.0,
+            "text": " My variable's name is name  And what value is going to be stored inside it?  The value is going to be stored as Tony Stark  So what will happen?  Here, a block will be taken"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 350.0,
+            "end": 365.0,
+            "text": " In that, the whole Tony Stark string will be stored  And we will give it a name of variable  Which is name  So as soon as we make a variable in our Java code  A box is reserved inside the memory"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 365.0,
+            "end": 377.0,
+            "text": " Inside that, the value of our variable is stored  And the name of that place is given  Like we give a name to a house  Similarly, the name of the variable is given to that place  Now all these blocks inside the memory"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 377.0,
+            "end": 388.0,
+            "text": " They have their own address  Like every house has its own address  Similarly, this block can have an address of 1000  This block can have an address of 1004  Assume that the address of this block is 5000"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 388.0,
+            "end": 400.0,
+            "text": " I have written random numbers  But memory is very organized  So every block has an address according to its own  And it is not necessary that the size of all these blocks is same  Like here it is possible that"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 400.0,
+            "end": 421.0,
+            "text": " The size of the block which is storing an integer is small  And the size of this block which is storing a big string is big  So according to this, the type of data you store in the memory  You are either occupying a big memory or a small memory  Now let's define our variables in our code"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 421.0,
+            "end": 439.0,
+            "text": " First of all, we defined our variable a is equal to 10  So for now, we have to focus on this a is equal to 10  We are ignoring this int because it is its type  Second, we made a variable b is equal to 5  Now if we want, we can print these variables"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 439.0,
+            "end": 452.0,
+            "text": " What do we have to do to print them?  We have to write the same statement  System.out.println  And suppose we want to print a  So what we have done is, we have written a in double quotes"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 452.0,
+            "end": 470.0,
+            "text": " Let's see what will happen if we print a in double quotes  A has been printed on the screen  Whatever we write in double quotes, it gets printed in the same way  But here we don't have to print a, we have to print a value  So here we will simply write a instead of double quotes a"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 470.0,
+            "end": 487.0,
+            "text": " Now to print this a, we executed the same line  And now a value is printed, which is 10  In the same way, we can print b as well  System.out.println b  Let's save and run"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 487.0,
+            "end": 507.0,
+            "text": " So this time a was printed first, then b was printed, which is 5  And not just a and b, we can print any other value as well  Suppose we have made another variable named, in which I have stored Tony Stark  Now I have to print Tony Stark  Println name"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 507.0,
+            "end": 527.0,
+            "text": " So this time how will the name be printed?  Here I executed the line  First a was printed, then b was printed  And finally my name variable was printed on my screen  Now these variables have a name, because we can change their value"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 527.0,
+            "end": 551.0,
+            "text": " So let's change their value  Suppose after running the program, I feel like keeping a value 50  So what I can do is, by writing a is equal to 50  I have made a value 50 in this line  And now if I write system.out.println and a"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 551.0,
+            "end": 569.0,
+            "text": " So a different value will be printed for me  Output till here is same  And finally when this line will execute, what will be printed?  Now it will be printed 50 on my screen, because here a value has been changed  So in the same way, if we feel like changing the value of a variable, we can do it"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 569.0,
+            "end": 583.0,
+            "text": " In fact, we can assign the value of one variable to another  Suppose I have to make a equal to b  So what I will write? a is equal to b  So what will happen?  Whatever value was in b, will be stored in a"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 583.0,
+            "end": 601.0,
+            "text": " So if b value was 5, then 5 will come to a  And a value will also be 5  So whatever value will be printed in the end, that will be equal to 5  Now let's discuss once, that in front of variables, the int we have written  Or the string we have written"
+        },
+        {
+            "number": "5",
+            "title": "Variables In Java",
+            "start": 601.0,
+            "end": 610.0,
+            "text": " Or we can define other type of variables  These types, where do they come from?  How many types are there in java?  And what is the significance of a variable?"
+        }
+    ],
+    "text": " Now we are going to talk about variables in Java and it is a very good concept when we talk about beginners Every programming language has its own variables What is the meaning of saying variables in Java? We must have read variables in Maths Like if we were given a problem in Maths Suppose we are given a rectangle whose one side is A and the other side is B So there can be some value of A and some value of B In Maths, this A and B are called variables In English, a variable means something whose value can change So in Java, variables are similar They are containers whose value can change Like if we were given a rectangle and if the length of its sides is defined Then we have taken A as 10 and B as 5 And if we have to find the perimeter of this rectangle Then its formula is 2 multiplied by A plus B Now in this expression, A and B are variables That means their value can change If tomorrow, I am given a square instead of this rectangle In which one side is A is equal to 10 and the other side is B is equal to 10 Then the value of B will change here If we are given 25 and 25 instead of 10 Then the value of both will change here So A and B are variables whose value can change There are other types of things in Java Like 2, its value will always be 2 Its value will never be 4, 10, A, B, C So such values which are same and universal We call them literals There are many literals in Java Like 1, 2, 3, 4, 5, 0 All these numbers are literals If we talk about characters Then we have used single quote for characters Character D or at the rate Or the asterisks we have seen Their values never change Because their values are universal and we know So we call them character literals So in Java, there can be 2 types of units One is our literals and other is our variables Now how do we define these variables Like what can we do with math variables We can write A is equal to 10, B is equal to 10, C is equal to 10 or C is equal to 5 To define Java variables, we have to write their type first Means we have to tell Java what type of variable it is For now, we will study the type and type of variables later For now, we have to write int for our integers First we have to write int Then we write the name of our variable Here our variable name is A Then we write its value Means A's value is 10 And finally our statement terminator is semi-golden Similarly, we have to define other variable For that, we will write int B is equal to 5 So here this is the name of my variable And this is the value of my variable And by writing is equal to, I have assigned the value of that variable in the name And the names of these variables A, B, C or the names of our classes Like we have given the name of our class as Java basics Or the names of our functions Like our main function which we write every time Our print function from which we get things printed Or our println function All these names in Java We call them as identifier So these A and B are the names of our identifiers or variables Now whenever we write a variable statement We make a variable in Java What is inside the memory? Java has its own memory What does it mean? Like we have earth People make plots on earth And make their house on that plot And their house has its own address Similarly, all the information we store in Java All that information is stored in memory How can we visualize it? This is the memory of Java There are small blocks inside this memory Like we have cut small plots on earth Similarly, there are small blocks Now as I have defined a variable in memory Int a is equal to 10 Similarly, a block is reserved in memory To which we have given the name of our variable And what value is stored inside it? The value of our variable is stored inside it Which is 10 If I define another variable Int b is equal to 5 Now what happens? A block is formed inside the memory Inside that, we have stored 5 And we have given its name as b Now I can make a third variable Int c is equal to 25 What will happen with this? A new block will be reserved inside the memory Whose name will be c And we will store its value as 25 And not only numbers If I want to store someone's name Like I want to store someone's name Now I have to ignore the string My variable's name is name And what value is going to be stored inside it? The value is going to be stored as Tony Stark So what will happen? Here, a block will be taken In that, the whole Tony Stark string will be stored And we will give it a name of variable Which is name So as soon as we make a variable in our Java code A box is reserved inside the memory Inside that, the value of our variable is stored And the name of that place is given Like we give a name to a house Similarly, the name of the variable is given to that place Now all these blocks inside the memory They have their own address Like every house has its own address Similarly, this block can have an address of 1000 This block can have an address of 1004 Assume that the address of this block is 5000 I have written random numbers But memory is very organized So every block has an address according to its own And it is not necessary that the size of all these blocks is same Like here it is possible that The size of the block which is storing an integer is small And the size of this block which is storing a big string is big So according to this, the type of data you store in the memory You are either occupying a big memory or a small memory Now let's define our variables in our code First of all, we defined our variable a is equal to 10 So for now, we have to focus on this a is equal to 10 We are ignoring this int because it is its type Second, we made a variable b is equal to 5 Now if we want, we can print these variables What do we have to do to print them? We have to write the same statement System.out.println And suppose we want to print a So what we have done is, we have written a in double quotes Let's see what will happen if we print a in double quotes A has been printed on the screen Whatever we write in double quotes, it gets printed in the same way But here we don't have to print a, we have to print a value So here we will simply write a instead of double quotes a Now to print this a, we executed the same line And now a value is printed, which is 10 In the same way, we can print b as well System.out.println b Let's save and run So this time a was printed first, then b was printed, which is 5 And not just a and b, we can print any other value as well Suppose we have made another variable named, in which I have stored Tony Stark Now I have to print Tony Stark Println name So this time how will the name be printed? Here I executed the line First a was printed, then b was printed And finally my name variable was printed on my screen Now these variables have a name, because we can change their value So let's change their value Suppose after running the program, I feel like keeping a value 50 So what I can do is, by writing a is equal to 50 I have made a value 50 in this line And now if I write system.out.println and a So a different value will be printed for me Output till here is same And finally when this line will execute, what will be printed? Now it will be printed 50 on my screen, because here a value has been changed So in the same way, if we feel like changing the value of a variable, we can do it In fact, we can assign the value of one variable to another Suppose I have to make a equal to b So what I will write? a is equal to b So what will happen? Whatever value was in b, will be stored in a So if b value was 5, then 5 will come to a And a value will also be 5 So whatever value will be printed in the end, that will be equal to 5 Now let's discuss once, that in front of variables, the int we have written Or the string we have written Or we can define other type of variables These types, where do they come from? How many types are there in java? And what is the significance of a variable?"
+}

@@ -1,0 +1,9 @@
+To find the input of Java in this code, we need to look at the relevant video chunk.
+
+From your video chunks, I found a relevant one where the concept of "Input" is discussed.
+
+The content is taught about how to capture user input in Java using the Scanner class. This is explained in the 9th video (as mentioned in the title) starting from around 52.8 seconds.
+
+So, if you go to Video 9 and start playing it from around 52.8 seconds, you should see the explanation about capturing user input using the Scanner class.
+
+Please watch this video to understand how to capture user input in Java.

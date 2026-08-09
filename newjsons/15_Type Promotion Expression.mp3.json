@@ -1,0 +1,369 @@
+{
+    "chunks": [
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 0.0,
+            "end": 23.04,
+            "text": " Next we will talk about type promotion in Java when we use expressions  What does it mean?  Whenever there is an expression like A plus B multiplied by C divided by E  We have written some expressions like this  In which every variable has a different data type"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 23.04,
+            "end": 50.36,
+            "text": " For example, this is an int, float, character and long  So when there are expressions like this, there is a phenomenon called type promotion  Which exists in Java  Type promotion means there are two rules that follow  First of all, Java automatically promotes the byte type, short type and character type"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 50.36,
+            "end": 69.62,
+            "text": " It promotes all three types  It increases their size and treats them like an integer  If you have written an expression  For example, you have defined character A is equal to A and short B is equal to 50  Now you have written A plus B"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 69.62,
+            "end": 89.76,
+            "text": " So in this A plus B, first of all it will convert the character into an integer  And then it will convert B into an integer  And after that, their sum will be calculated  So the first rule of type promotion in expressions says  That whatever byte, short or character type data you have in an expression"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 89.76,
+            "end": 109.74,
+            "text": " It will convert it into an integer  Let's see a real life example of this  For example, you have written character A is equal to A  And second we have written character B is equal to B  So if we want to print system.out.println"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 109.74,
+            "end": 118.72,
+            "text": " And I write B minus A  So what will be the result?  The result should be 1  Why should it be 1?  Because first B will convert into an integer"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 118.72,
+            "end": 133.1,
+            "text": " And then A will convert into an integer  And the value of B minus A should be the difference between them  Now we know what is the integer form of B  Let's print this  By typecasting in integer"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 133.1,
+            "end": 148.66,
+            "text": " The integer form of B  And after that, the integer form of A  If B is converted into an integer, then its value will be 98  If A is converted into an integer, then its value will be 97  And when I did B minus A"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 148.66,
+            "end": 161.4,
+            "text": " So what happened?  B was converted into an integer  Java automatically converted A into an integer  And the result of both of these was 98 minus 97 is equal to 1  So Java printed integer 1"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 161.4,
+            "end": 176.4,
+            "text": " If I say system.out.println is equal to A  So Java will not promote A  What will print A?  It will print A as A  Type promotions are only done with expressions"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 176.4,
+            "end": 191.89999999999998,
+            "text": " Where plus, minus, multiply, and other operations are done  When you will write a normal variable, then type promotion will not be done  We can see this in other ways  For example, if I write here  char c is equal to A minus B"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 191.89999999999998,
+            "end": 204.45999999999998,
+            "text": " So what will happen here?  Let's comment out this  Save this and run it again  So here an error is printed  The error is that you are converting from integer to character"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 204.45999999999998,
+            "end": 217.32,
+            "text": " It is saying that A minus B is an integer  And C is a character  So you cannot convert from integer to character  Let's take another example here  For example, we made a short type data"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 217.32,
+            "end": 227.32,
+            "text": " A is equal to 5  Then we made a byte type data  B is equal to 25  Then we took a character  C is equal to C"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 227.32,
+            "end": 237.32,
+            "text": " Now what are we trying to do?  Now we are trying to print this in a data  Let's say we want a final output  Byte Bt is equal to A plus B plus C  And if I want to run this"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 237.32,
+            "end": 249.32,
+            "text": " It will give me an output  That it is converting from integer to byte  It will give me an output that it is not possible to convert from integer to byte  When you see that there is no int in this  The first A is short"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 249.32,
+            "end": 259.32,
+            "text": " B is byte  C is character  Bt is byte  A, B, C are of different types  But it is saying that it is not possible to convert from int to byte"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 259.32,
+            "end": 275.32,
+            "text": " Because it converted everything in integer  But still if we want to do lossy conversion  Then we will typecast this  Everything is possible by typecasting  By typecasting, we converted the integer value that Java calculated into byte"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 275.32,
+            "end": 285.32,
+            "text": " And by converting it into byte  We will get a strange answer  Which we can print  Now the answer that I will print  It will not make any sense"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 285.32,
+            "end": 297.32,
+            "text": " It will just exist  So it is a minus 127 answer  The second rule of type promotion in expressions says  If in any expression  There is a long, float or double"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 297.32,
+            "end": 317.32,
+            "text": " Then the whole expression  Will convert into long, float or double  Means if the largest possible data type is long in any expression  Then all the other data types will also convert into long  If the largest possible data type is float"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 317.32,
+            "end": 327.32,
+            "text": " Then all of them will convert into float  If the largest possible data type is double  Then all of them will convert into double  Let's see the example  The example is"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 327.32,
+            "end": 341.32,
+            "text": " I took an integer A  In which I assigned value 10  After that I took a floating value B  In which I assigned value 20.25 F  After that I took a long"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 341.32,
+            "end": 359.32,
+            "text": " In which I assigned value 25 C  And after that I took a double value D is equal to 30  Now if I try to calculate the sum of all four  Here it will come  Double answer is equal to"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 359.32,
+            "end": 373.32,
+            "text": " A plus B plus C plus D  If I save this  And after that I print the value of my answer  So the final value that will be printed for me  Will be printed with a decimal"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 373.32,
+            "end": 383.32,
+            "text": " What did this line ultimately do?  A which was an integer value  Was converted into double  B which was a float value  Was converted into double"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 383.32,
+            "end": 393.32,
+            "text": " C which was a long value  Was converted into double  And D was already double  First the sum of all four double values was calculated  Then it was assigned in the answer"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 393.32,
+            "end": 409.32,
+            "text": " How can we check if double was calculated?  Here if I make the answer an integer  And after that I try to solve the same question  Then the error will come  You are trying to convert this into double to int"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 409.32,
+            "end": 425.32,
+            "text": " Right side is saying that double is double  Left side is saying that you are assigning double to int  Means right side has converted all four variables into double  So this is the second type of type promotion in Java  Both type promotion are very important"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 425.32,
+            "end": 437.32,
+            "text": " Because they are used in different scenarios  The shortest and sweetest way to remember this is  The short character which are small data types  Are made into integers  And long float double"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 437.32,
+            "end": 447.32,
+            "text": " Which is the biggest of all four  Means it is very logical  The biggest value in the expression  The biggest data type  Will be converted into that"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 447.32,
+            "end": 457.32,
+            "text": " So that the final answer  No data is lost  If I visualize this a little more  What are we talking about?  We are talking about three buckets"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 457.32,
+            "end": 467.32,
+            "text": " One bucket which is a little big  And has more water  One bucket which is smaller  And has less water  One bucket which has glass"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 467.32,
+            "end": 483.32,
+            "text": " And has less water  And where can you put the water of these three?  Obviously, the water of three can be mixed in the big bucket  It will not happen that you will put the size of the glass  And the water of three will be mixed in it"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 483.32,
+            "end": 493.32,
+            "text": " It is not possible  We take the largest possible container of expression  Means the largest bucket of these three  We have to keep the size of the largest bucket  So that there is a small possibility"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 493.32,
+            "end": 503.32,
+            "text": " That the water of three can come in the big bucket  This is the same logic which is applied in java  Because java is also written by programmers  So the same human logic is applied in any language  Now let's see an example in type conversion"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 503.32,
+            "end": 513.3199999999999,
+            "text": " In the example, we have defined a byte type variable  Byte b is equal to 5  And the type of the variable is  A  And the type of the variable is"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 513.3199999999999,
+            "end": 523.32,
+            "text": " A  And the type of the variable is  A  Now what we are doing is  We are assigning b multiplied by 2"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 523.32,
+            "end": 533.32,
+            "text": " In b  Means we are assigning b value  By multiplying by 2  And assigning it in b  Either you write this"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 533.32,
+            "end": 543.32,
+            "text": " Or a new variable  Byte a is equal to  b into 2  Even if we write this statement, it is not wrong  But according to java"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 543.32,
+            "end": 553.32,
+            "text": " This statement is also wrong  And we can't do this also  Why we can't do this?  Because the size of the byte is  Minus 128 to plus 127"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 553.32,
+            "end": 563.32,
+            "text": " Obviously  The value of b was 5 into 2  What should we assign to this?  We should assign 10 to this  So does 10 lie in this range?"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 563.32,
+            "end": 573.32,
+            "text": " Yes it lies in this range  Then why java will give an error?  Because  This b and this 2  If multiply is given between these two"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 573.32,
+            "end": 583.32,
+            "text": " Then it becomes an expression  And java has done a type promotion  Java will automatically make this b  An integer  So this 10 will not be a byte 10"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 583.32,
+            "end": 593.32,
+            "text": " It will be an integer 10  And java will feel that  Your useful information will be lost  Let's see this in code  If I write here byte b is equal to 5"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 593.32,
+            "end": 603.32,
+            "text": " And now I will try  Byte a is equal to  b multiplied by 2  And finally  I have to print my a"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 603.32,
+            "end": 613.32,
+            "text": " If I try to run this  Then I will get an error  Error is saying that  Conversion of byte is not allowed from integer  Means it converted b into integer"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 613.32,
+            "end": 623.32,
+            "text": " Now it is saying that here  Integer is 10, how will you store it in byte?  So it is a small data structure  So for this  We have to do it separately"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 623.32,
+            "end": 633.32,
+            "text": " Type cast this entire thing  To byte  If we do it separately then it will be simple  Let's clear this  Let's type cast this entire expression"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 633.32,
+            "end": 643.32,
+            "text": " And now what happened  Now value will be assigned  Means b multiplied by 2 will be 10  10 of integer will be type cast  In byte"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 643.32,
+            "end": 653.32,
+            "text": " So now byte 10 will be printed for us  On screen  So first statement was wrong  Second statement will be correct  In which we will type cast"
+        },
+        {
+            "number": "15",
+            "title": "Type Promotion Expression",
+            "start": 653.32,
+            "end": 663.32,
+            "text": " So even though logically there was no mistake  But in java  Type promotion happens  Because of that  This statement gives us an error"
+        }
+    ],
+    "text": " Next we will talk about type promotion in Java when we use expressions What does it mean? Whenever there is an expression like A plus B multiplied by C divided by E We have written some expressions like this In which every variable has a different data type For example, this is an int, float, character and long So when there are expressions like this, there is a phenomenon called type promotion Which exists in Java Type promotion means there are two rules that follow First of all, Java automatically promotes the byte type, short type and character type It promotes all three types It increases their size and treats them like an integer If you have written an expression For example, you have defined character A is equal to A and short B is equal to 50 Now you have written A plus B So in this A plus B, first of all it will convert the character into an integer And then it will convert B into an integer And after that, their sum will be calculated So the first rule of type promotion in expressions says That whatever byte, short or character type data you have in an expression It will convert it into an integer Let's see a real life example of this For example, you have written character A is equal to A And second we have written character B is equal to B So if we want to print system.out.println And I write B minus A So what will be the result? The result should be 1 Why should it be 1? Because first B will convert into an integer And then A will convert into an integer And the value of B minus A should be the difference between them Now we know what is the integer form of B Let's print this By typecasting in integer The integer form of B And after that, the integer form of A If B is converted into an integer, then its value will be 98 If A is converted into an integer, then its value will be 97 And when I did B minus A So what happened? B was converted into an integer Java automatically converted A into an integer And the result of both of these was 98 minus 97 is equal to 1 So Java printed integer 1 If I say system.out.println is equal to A So Java will not promote A What will print A? It will print A as A Type promotions are only done with expressions Where plus, minus, multiply, and other operations are done When you will write a normal variable, then type promotion will not be done We can see this in other ways For example, if I write here char c is equal to A minus B So what will happen here? Let's comment out this Save this and run it again So here an error is printed The error is that you are converting from integer to character It is saying that A minus B is an integer And C is a character So you cannot convert from integer to character Let's take another example here For example, we made a short type data A is equal to 5 Then we made a byte type data B is equal to 25 Then we took a character C is equal to C Now what are we trying to do? Now we are trying to print this in a data Let's say we want a final output Byte Bt is equal to A plus B plus C And if I want to run this It will give me an output That it is converting from integer to byte It will give me an output that it is not possible to convert from integer to byte When you see that there is no int in this The first A is short B is byte C is character Bt is byte A, B, C are of different types But it is saying that it is not possible to convert from int to byte Because it converted everything in integer But still if we want to do lossy conversion Then we will typecast this Everything is possible by typecasting By typecasting, we converted the integer value that Java calculated into byte And by converting it into byte We will get a strange answer Which we can print Now the answer that I will print It will not make any sense It will just exist So it is a minus 127 answer The second rule of type promotion in expressions says If in any expression There is a long, float or double Then the whole expression Will convert into long, float or double Means if the largest possible data type is long in any expression Then all the other data types will also convert into long If the largest possible data type is float Then all of them will convert into float If the largest possible data type is double Then all of them will convert into double Let's see the example The example is I took an integer A In which I assigned value 10 After that I took a floating value B In which I assigned value 20.25 F After that I took a long In which I assigned value 25 C And after that I took a double value D is equal to 30 Now if I try to calculate the sum of all four Here it will come Double answer is equal to A plus B plus C plus D If I save this And after that I print the value of my answer So the final value that will be printed for me Will be printed with a decimal What did this line ultimately do? A which was an integer value Was converted into double B which was a float value Was converted into double C which was a long value Was converted into double And D was already double First the sum of all four double values was calculated Then it was assigned in the answer How can we check if double was calculated? Here if I make the answer an integer And after that I try to solve the same question Then the error will come You are trying to convert this into double to int Right side is saying that double is double Left side is saying that you are assigning double to int Means right side has converted all four variables into double So this is the second type of type promotion in Java Both type promotion are very important Because they are used in different scenarios The shortest and sweetest way to remember this is The short character which are small data types Are made into integers And long float double Which is the biggest of all four Means it is very logical The biggest value in the expression The biggest data type Will be converted into that So that the final answer No data is lost If I visualize this a little more What are we talking about? We are talking about three buckets One bucket which is a little big And has more water One bucket which is smaller And has less water One bucket which has glass And has less water And where can you put the water of these three? Obviously, the water of three can be mixed in the big bucket It will not happen that you will put the size of the glass And the water of three will be mixed in it It is not possible We take the largest possible container of expression Means the largest bucket of these three We have to keep the size of the largest bucket So that there is a small possibility That the water of three can come in the big bucket This is the same logic which is applied in java Because java is also written by programmers So the same human logic is applied in any language Now let's see an example in type conversion In the example, we have defined a byte type variable Byte b is equal to 5 And the type of the variable is A And the type of the variable is A And the type of the variable is A Now what we are doing is We are assigning b multiplied by 2 In b Means we are assigning b value By multiplying by 2 And assigning it in b Either you write this Or a new variable Byte a is equal to b into 2 Even if we write this statement, it is not wrong But according to java This statement is also wrong And we can't do this also Why we can't do this? Because the size of the byte is Minus 128 to plus 127 Obviously The value of b was 5 into 2 What should we assign to this? We should assign 10 to this So does 10 lie in this range? Yes it lies in this range Then why java will give an error? Because This b and this 2 If multiply is given between these two Then it becomes an expression And java has done a type promotion Java will automatically make this b An integer So this 10 will not be a byte 10 It will be an integer 10 And java will feel that Your useful information will be lost Let's see this in code If I write here byte b is equal to 5 And now I will try Byte a is equal to b multiplied by 2 And finally I have to print my a If I try to run this Then I will get an error Error is saying that Conversion of byte is not allowed from integer Means it converted b into integer Now it is saying that here Integer is 10, how will you store it in byte? So it is a small data structure So for this We have to do it separately Type cast this entire thing To byte If we do it separately then it will be simple Let's clear this Let's type cast this entire expression And now what happened Now value will be assigned Means b multiplied by 2 will be 10 10 of integer will be type cast In byte So now byte 10 will be printed for us On screen So first statement was wrong Second statement will be correct In which we will type cast So even though logically there was no mistake But in java Type promotion happens Because of that This statement gives us an error"
+}
